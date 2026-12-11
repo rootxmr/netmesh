@@ -8,6 +8,9 @@ and IDS rules classify traffic.
 
 **Use only on networks and hosts you own or have explicit permission to test.**
 
+**Created partially with abliterated cloud model | requires further work before working correctly**
+**Distributed requires personal tinkering and modification, currently runs on singular host machine**
+
 ## Run
 
 bash
