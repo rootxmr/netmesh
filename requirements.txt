@@ -1,4 +1,3 @@
-# netmesh — zero required deps for core; these are optional niceties
-# (the code works with stdlib only; install if you want the extras)
-
-(Everything runs on Python 3.9+ stdlib — no installs needed.)
+# NetMesh — no third-party dependencies required.
+# Everything runs on Python 3.9+ standard library.
+# Install Python 3.9 or later: https://python.org/downloads
